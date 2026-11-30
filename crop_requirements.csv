@@ -1,0 +1,7 @@
+Crop,Min_Temp_C,Max_Temp_C,Min_Rainfall_mm,Max_Rainfall_mm,Ideal_pH_Min,Ideal_pH_Max,Growth_Duration_Days,Data_Status,Rainfall_Interpretation
+Groundnut,20,30,500,1000,6.0,7.0,120,Provisional assumption; validate before final experiments,"Seasonal total; provisional, not daily requirement"
+Potato,15,25,400,600,5.5,6.8,90,Provisional assumption; validate before final experiments,"Seasonal total; provisional, not daily requirement"
+Onion,13,24,350,750,6.0,7.5,120,Provisional assumption; validate before final experiments,"Seasonal total; provisional, not daily requirement"
+Maize,21,27,500,800,5.5,7.5,100,Provisional assumption; validate before final experiments,"Seasonal total; provisional, not daily requirement"
+Soybean,20,30,600,900,6.0,7.0,100,Provisional assumption; validate before final experiments,"Seasonal total; provisional, not daily requirement"
+Sweet Potato,21,26,750,1000,5.8,6.5,120,Provisional assumption; validate before final experiments,"Seasonal total; provisional, not daily requirement"
